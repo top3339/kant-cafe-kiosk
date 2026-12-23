@@ -17,7 +17,9 @@ for a in menus:
     print(f"{a['id']}. {a['name']} - {a['price']}원")
 print("0. 결제하기")
 
+
 while True:
+    print("=== 메뉴를 고르세요 ===")
     choice = int(input("메뉴 번호: "))
 
 
@@ -48,6 +50,7 @@ while True:
     # TODO 5. 수량을 입력받으세요.
     #         1보다 작으면 "수량은 1개 이상이어야 합니다."를 출력하고
     #         메뉴 번호 입력으로 돌아가세요.
+    print("=== 수량을 입력해주세요 ===")
     count = int(input("수량: "))
     if count < 1:
         print("수량은 1개 이상이어야 합니다.")
@@ -65,6 +68,7 @@ if not cart:
     print("주문 내역이 없습니다.")
 else:
     total = 0
+    print("=== 주문 확인 ===")
     for item in cart:
         item_total = item["price"] * item["count"]
         total += item_total
@@ -74,5 +78,6 @@ else:
 if total >= 10000:
     discount = total * 0.1
     total -= discount
+    print("=== 결제 정보 ===")
     print(f"할인 금액: -{discount}원")
     print(f"결제 금액: {total}원")
