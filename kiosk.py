@@ -74,4 +74,5 @@ else:
 if total >= 10000:
     discount = total * 0.1
     total -= discount
+    print(f"할인 금액: -{discount}원")
     print(f"결제 금액: {total}원")
