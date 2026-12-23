@@ -58,10 +58,16 @@ while True:
     # TODO 6. 메뉴 이름, 가격, 수량을 딕셔너리로 만들어 cart에 추가하세요.
     #         (힌트: cart.append({"name": ..., "price": ..., "count": ...}))
     cart.append({"name": selected["name"], "price": selected["price"], "count": count}) 
-    
-    break  # TODO 1~6을 모두 완성한 뒤 이 줄을 지우세요. (무한 루프 방지용)
 
 # TODO 7. cart가 비어 있으면 "주문 내역이 없습니다."를 출력하세요.
 #         비어 있지 않으면 for문으로 영수증을 출력하면서 합계를 계산하세요.
-
+if not cart:
+    print("주문 내역이 없습니다.")
+else:
+    total = 0
+    for item in cart:
+        item_total = item["price"] * item["count"]
+        total += item_total
+        print(f"{item['name']} - {item['price']}원 x {item['count']} = {item_total}원")
+ 
 # TODO 8. 합계가 10,000원 이상이면 10% 할인한 뒤 결제 금액을 출력하세요.
