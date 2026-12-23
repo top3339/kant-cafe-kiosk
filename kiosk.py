@@ -32,11 +32,16 @@ while True:
             break        
     # TODO 4. 메뉴를 찾지 못했다면 "없는 메뉴입니다. 다시 선택해주세요."를 출력하고
     #         메뉴 번호 입력으로 돌아가세요. (힌트: continue)
-    
+    if selected is None:
+        print("없는 메뉴입니다. 다시 선택해주세요.")
+        continue
     # TODO 5. 수량을 입력받으세요.
     #         1보다 작으면 "수량은 1개 이상이어야 합니다."를 출력하고
     #         메뉴 번호 입력으로 돌아가세요.
-
+    count = int(input("수량: "))
+    if count < 1:
+        print("수량은 1개 이상이어야 합니다.")
+        continue
     # TODO 6. 메뉴 이름, 가격, 수량을 딕셔너리로 만들어 cart에 추가하세요.
     #         (힌트: cart.append({"name": ..., "price": ..., "count": ...}))
 
