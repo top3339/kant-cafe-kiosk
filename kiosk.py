@@ -29,11 +29,10 @@ while True:
     for menu in menus:
         if menu["id"] == choice:
             selected = menu
-            break
-        
+            break        
     # TODO 4. 메뉴를 찾지 못했다면 "없는 메뉴입니다. 다시 선택해주세요."를 출력하고
     #         메뉴 번호 입력으로 돌아가세요. (힌트: continue)
-
+    
     # TODO 5. 수량을 입력받으세요.
     #         1보다 작으면 "수량은 1개 이상이어야 합니다."를 출력하고
     #         메뉴 번호 입력으로 돌아가세요.
